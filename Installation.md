@@ -4,7 +4,7 @@
 - Git
 - uv
 
-## Installation
+## Steps
 1. Install Python 3.10.0 or above. Ensure `Add Python x.x to PATH` is checked.
 2. Install [Git](https://git-scm.com/downloads/win).
 3. Install uv, through `pip` command or via [Standalone installer](https://docs.astral.sh/uv/getting-started/installation/#standalone-installer).
