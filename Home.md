@@ -9,10 +9,10 @@ Some of the key features include:
 - Config support
 
 ## Quick Links
-- [Installation Guide](./installation.md)
-- [Usage Guide](./usage.md)
-- ~~[API Reference](./api.md)~~
-- ~~[Configuration](./configuration.md)~~
+- [Installation Guide](./installation)
+- [Usage Guide](./usage)
+- ~~[API Reference]()~~
+- ~~[Configuration]()~~
 
 ## Getting Started
 See the [Installation Guide](./installation.md) to set up tk3u8 on your system.
