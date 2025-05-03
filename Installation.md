@@ -1,29 +1,87 @@
 ## Requirements
 - Windows OS
 - Python `>=3.10.0`
-- Git
+- ffmpeg
 - uv
+- Git
 
 ## Steps
 1. Install Python 3.10.0 or above. Ensure `Add Python x.x to PATH` is checked.
-2. Install [Git](https://git-scm.com/downloads/win).
-3. Install uv, through `pip` command or via [Standalone installer](https://docs.astral.sh/uv/getting-started/installation/#standalone-installer).
+2. Install [ffmpeg](https://ffmpeg.org/download.html). Ensure ffmpeg is added to [PATH](https://phoenixnap.com/kb/ffmpeg-windows#Step_3_Add_FFmpeg_to_PATH).
+3. Install [Git](https://git-scm.com/downloads/win).
+4. Install uv, through `pip` command or via [Standalone installer](https://docs.astral.sh/uv/getting-started/installation/#standalone-installer).
     ```sh
     pip install uv
     ```
-4. Clone this repository using Git.
+5. Clone this repository using Git.
     ```sh
     git clone https://github.com/Scoofszlo/tk3u8.git
     ```
-5. Change the current directory to the project's folder.
+6. Change the current directory to the project's folder.
     ```sh
     cd tk3u8
     ```
-6. Use the latest published release. (Skip this step if you want to use all of latest changes and updates from this repository.)
+7. Use the latest published release. (Skip this step if you want to use all of latest changes and updates from this repository.)
     ```sh
     git checkout tags/v0.1.1
     ```
-7. Run the program.
+8. Run the program.
     ```sh
     uv run -m tk3u8 -h
     ```
+    When installed properly, the output should look like this:
+    ```text
+    Usage: __main__.py [-h] [-q {original,uhd_60,uhd,hd_60,hd,ld,sd}] [--proxy PROXY] username
+
+    tk3u8 - A TikTok live downloader
+
+    Positional Arguments:
+    username                The username to be used for recording live stream
+
+    Options:
+    -h, --help              show this help message and exit
+    -q {original,uhd_60,uhd,hd_60,hd,ld,sd}
+                            Specify the quality of the video to download. Default: original
+    --proxy PROXY           The proxy server to use for downloading. Sample format: 127.0.0.1:8080
+    ```
+
+For steps on how to use the program, head over to the [Usage](./usage.md) guide.
+## Verifying Installation
+
+In case that there are some problems during the installation, ensure that all requirements are properly installed. You can verify each one by running the following commands in your terminal or command prompt:
+
+- **Python**
+    ```sh
+    python --version
+    
+    # Sample output
+    Python 3.12.2
+    ```
+
+- **ffmpeg**
+    ```sh
+    ffmpeg -version
+
+    # Sample output
+    ffmpeg version 2024-11-11-git-96d45c3b21-full_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers
+    ...
+    ```
+    
+
+- **uv**
+    ```sh
+    uv --version
+
+    # Sample output
+    uv 0.6.17 (8414e9f3d 2025-04-25)
+    ```
+
+- **Git**
+    ```sh
+    git --version
+    
+    # Sample output
+    git version x.x.x
+    ```
+
+If any command fails or shows an error, revisit the installation steps for that requirement.
