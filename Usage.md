@@ -1,5 +1,3 @@
-# Usage
-
 There are two ways to use this program. For the easiest and straightforward approach, you can [use the program through your terminal](#using-through-terminal). Advanced users may choose to use the program within a script, however, the steps will not be included in this guide as I have yet to publish an official package for this project (I hope you can wait!).
 
 ## Using through terminal
