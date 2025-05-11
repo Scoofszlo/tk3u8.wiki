@@ -46,3 +46,11 @@ To fix this issue, use VPN and avoid setting `tt_target_idc` in the config file.
 Alternatively, if one prefers not using VPN, you can set the `tt_target_idc` to any valid values such as `alisg` or `useast1a`. These are the valid values that I have tested and work so far.
 
 Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often.
+
+## See Also
+
+- [Installation Guide](./installation)
+- [Usage Guide](./usage)
+- [Issues](./issues)
+- ~~[API Reference]()~~
+- ~~[Configuration]()~~
