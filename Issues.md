@@ -47,6 +47,10 @@ Alternatively, if one prefers not using VPN, you can set the `tt_target_idc` to 
 
 Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often.
 
+## `StreamDataNotFoundError` occurs
+
+The cause of this exception is not yet confirmed due to limited testing, but I suspect that this is due to live restrictions. To fix this, you have to supply `sessionid_ss` in your config file. To set this up, refer to the [Usage](https://github.com/Scoofszlo/tk3u8/wiki/Usage) guide.
+
 ## See Also
 
 - [Installation Guide](./installation)
