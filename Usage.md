@@ -57,7 +57,10 @@ For most cases, you don't really need to supply proxy and you can just skip this
 
 ## See Also
 
+## See Also
+
 - [Installation Guide](./installation)
 - [Usage Guide](./usage)
+- [Issues](./issues)
 - ~~[API Reference]()~~
 - ~~[Configuration]()~~
