@@ -11,6 +11,7 @@ Some of the key features include:
 ## Quick Links
 - [Installation Guide](./installation)
 - [Usage Guide](./usage)
+- [Issues](./issues)
 - ~~[API Reference]()~~
 - ~~[Configuration]()~~
 
