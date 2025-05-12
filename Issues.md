@@ -55,6 +55,6 @@ The cause of this exception is not yet confirmed due to limited testing, but I s
 
 - [Installation Guide](./installation)
 - [Usage Guide](./usage)
-- [Configuration](./configuration)
+- [Configuration Guide](./configuration)
 - [Issues](./issues)
 - ~~[API Reference]()~~
