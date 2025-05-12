@@ -46,6 +46,7 @@
     ```
 
 For steps on how to use the program, head over to the [Usage](./usage.md) guide.
+
 ## Verifying Installation
 
 In case that there are some problems during the installation, ensure that all requirements are properly installed. You can verify each one by running the following commands in your terminal or command prompt:
