@@ -19,6 +19,6 @@ Some of the key features include:
 ## Getting Started
 See the [Installation Guide](./installation.md) to set up tk3u8 on your system.
 
-## Troubleshooting & FAQ
-- ~~[Common Issues]()~~
-- ~~[Configuration Help]()~~
+## Troubleshooting Issues
+- [Issues](./issues)
+- [Configuration Guide](./configuration)
