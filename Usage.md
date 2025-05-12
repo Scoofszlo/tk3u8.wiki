@@ -61,6 +61,6 @@ For most cases, you don't really need to supply proxy and you can just skip this
 
 - [Installation Guide](./installation)
 - [Usage Guide](./usage)
+- [Configuration Guide](./configuration)
 - [Issues](./issues)
 - ~~[API Reference]()~~
-- ~~[Configuration]()~~
