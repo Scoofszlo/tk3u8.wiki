@@ -2,12 +2,12 @@ This page covers the issues that may arise within the usage of the program, expl
 
 ## `WAFChallengeError` occasionally pops up
 
-Occasionally, when you download a stream from a user, you may encouter `WAFChallengeError` raised by the program. There is no solid evidence for this one, but one possible reason is that it is just the site's prevention of handling bot requests to their server.
+Occasionally, when you download a stream from a user, you may encounter `WAFChallengeError` raised by the program. There is no solid evidence for this one, but one possible reason is that it is just the site's prevention of handling bot requests to their server.
 
 Based on testing so far, here are some possible temporary fixes.:
 - Wait for a minute or two and try again.
 - Use a VPN; or
-- Set up `session_id_ss` and `tt_target_idc` in the config file.
+- Set up `session_id_ss` and `tt_target_idc` in the config file. [[Guide]](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc)
 
 I have discovered a method to potentially minimize this error to happen. This is planned for release somewhere in `v0.3.0` or `v0.4.0`, so stay tuned!
 
@@ -45,11 +45,11 @@ To fix this issue, use VPN and avoid setting `tt_target_idc` in the config file.
 
 Alternatively, if one prefers not using VPN, you can set the `tt_target_idc` to any valid values such as `alisg` or `useast1a`. These are the valid values that I have tested and work so far.
 
-Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often.
+Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often. The guide for these methods is available [here](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
 
 ## `StreamDataNotFoundError` occurs
 
-The cause of this exception is not yet confirmed due to limited testing, but I suspect that this is due to live restrictions. To fix this, you have to supply `sessionid_ss` in your config file. To set this up, refer to the [Usage](https://github.com/Scoofszlo/tk3u8/wiki/Usage) guide.
+The cause of this exception is not yet confirmed due to limited testing, but I suspect that this is due to live restrictions. To fix this, you have to supply `sessionid_ss` in your config file. To set this up, refer to this [guide](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
 
 ## See Also
 
