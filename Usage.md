@@ -20,11 +20,11 @@ If the user is live, the program will show the following output:
 ```sh
 Starting download:
 Username: @username
-Quality: Quality.ORIGINAL
+Quality: original
 Stream Link: https://pull-hls-f16-va01.tiktokcdn.com/... # Stream link may vary
 ```
 
-After this appears, you will see many messages popping up, which is from yt-dlp, an external program installed within this project. If this kinda overwhelms you, you don't have to worry about these messages. It is just the library that logs its activity as it is processing and capturing the live stream data.
+After this appears, you will see many messages popping up, which is from ffmpeg. If this kinda overwhelms you, you don't have to worry about these messages. It is just the library that logs its activity as it is processing and capturing the live stream data.
 
 ### Saving the live stream
 
@@ -54,8 +54,6 @@ proxy = "127.0.0.1:80" # Replace with your actual proxy address
 If there are both proxy address supplied in the command-line arg and in the config file, the former will be used instead.
 
 For most cases, you don't really need to supply proxy and you can just skip this one instead.
-
-## See Also
 
 ## See Also
 
