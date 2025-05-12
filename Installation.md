@@ -91,6 +91,6 @@ If any command fails or shows an error, revisit the installation steps for that 
 
 - [Installation Guide](./installation)
 - [Usage Guide](./usage)
+- [Configuration Guide](./configuration)
 - [Issues](./issues)
 - ~~[API Reference]()~~
-- ~~[Configuration]()~~
