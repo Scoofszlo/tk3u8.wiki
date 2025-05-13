@@ -2,7 +2,7 @@ There are two ways to use this program. For the easiest and straightforward appr
 
 ## Using through terminal
 
-The simplest way to use this program is through your terminal (e.g., Command Prompt on Windows). After following the [installation](./installation.md) steps, you can now use several commands to perform basic stuff like [downloading a live stream](#downloading-a-live-stream). Refer to the following steps below on each command usage.
+The simplest way to use this program is through your terminal (e.g., Command Prompt on Windows). After following the [installation](https://github.com/Scoofszlo/tk3u8/wiki/Installation) steps, you can now use several commands to perform basic stuff like [downloading a live stream](#downloading-a-live-stream). Refer to the following steps below on each command usage.
 
 ### Downloading a live stream
 
