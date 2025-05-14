@@ -41,11 +41,11 @@ As I have observed, no stream links appear for any quality (original, uhd, hd, s
 }
 ```
 
-To fix this issue, use VPN and avoid setting `tt_target_idc` in the config file. The server that you should connect could be anywhere, as long as it is not the US servers or one nearby.
+To fix this issue, use VPN and/or avoid setting `tt_target_idc` in the config file. If you are using a VPN, the server that you should connect could be anywhere, as long as it is not the US servers or one nearby.
 
-Alternatively, if one prefers not using VPN, you can set the `tt_target_idc` to any valid values such as `alisg` or `useast1a`. These are the valid values that I have tested and work so far.
+Alternatively, if one prefers not using VPN, you can set the `tt_target_idc` to any valid values such as `alisg` or `useast1a`. These are the valid values that I have tested and have work so far.
 
-Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often. The guide for these methods is available [here](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
+Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often. Nevertheless, the guide for setting up `tt_target_idc` in the config file is available [here](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
 
 ## `StreamDataNotFoundError` occurs
 
