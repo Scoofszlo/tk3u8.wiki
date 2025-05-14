@@ -25,14 +25,14 @@ As I have observed, no stream links appear for any quality (original, uhd, hd, s
         "sd": {
             "main": {
                 "flv": "https://pull-q5-sg01.fcdn.eu.tiktokcdn.com/stage/stream-0000000000000000000_sd.flv?expire=0000000000&sign=00000000000000000000000000000000",
-                "hls": "",  // There should be an HLS link here, but the source only provides an FLV link.
+                "hls": "",  // There should be an HLS link here, but the source only provides an empty string.
                 "other_keys": "..."
             }
         },
         "ld": {
             "main": {
                 "flv": "https://pull-q5-sg01.fcdn.eu.tiktokcdn.com/stage/stream-0000000000000000000_sd.flv?expire=0000000000&sign=00000000000000000000000000000000",
-                "hls": "",  // There should be an HLS link here, but the source only provides an FLV link.
+                "hls": "",  // There should be an HLS link here, but the source only provides an empty string.
                 "other_keys": "..."
             }
         },
