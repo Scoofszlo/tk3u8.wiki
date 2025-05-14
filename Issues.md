@@ -13,9 +13,9 @@ I have discovered a method to potentially minimize this error to happen. This is
 
 ## `StreamLinkNotFoundError` occurs
 
-This one is likely to happen for those who live in the US region (and potentially nearby countries as well), or if you set `tt_target_idc` to `useast2a` in the config file. To explain in simple terms, `tt_target_idc` is kinda like the server location that your account connects to. 
+This one is likely to happen for those who live in the US region (and potentially nearby countries as well), or if you set `tt_target_idc` to `useast2a` in the config file. To explain `tt_target_idc` in simple terms, it is kinda like the server location that your account connects to. 
 
-As I have observed, no stream links appear for any  quality (original, uhd, hd, sd, etc.). Below is an example from what gets scraped from source (with actual data removed).
+As I have observed, no stream links appear for any quality (original, uhd, hd, sd, etc.), causing this exception to occur. Below is an example from what gets scraped from source (with actual data removed).
 
 
 ```json
