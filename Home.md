@@ -17,7 +17,7 @@ Some of the key features include:
 - ~~[API Reference]()~~
 
 ## Getting Started
-See the [Installation Guide](./installation.md) to set up tk3u8 on your system.
+See the [Installation Guide](./installation) to set up tk3u8 on your system.
 
 ## Troubleshooting Issues
 - [Issues](./issues)
