@@ -45,7 +45,7 @@
     --proxy PROXY           The proxy server to use for downloading. Sample format: 127.0.0.1:8080
     ```
 
-For steps on how to use the program, head over to the [Usage](./usage.md) guide.
+For steps on how to use the program, head over to the [Usage](./usage) guide.
 
 ## Verifying Installation
 
