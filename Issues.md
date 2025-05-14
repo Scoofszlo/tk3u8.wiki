@@ -45,7 +45,7 @@ To fix this issue, use VPN and/or avoid setting `tt_target_idc` in the config fi
 
 Alternatively, if one prefers not using VPN, you can set the `tt_target_idc` to any valid values such as `alisg` or `useast1a`. These are the valid values that I have tested and have work so far.
 
-Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often. Nevertheless, the guide for setting up `tt_target_idc` in the config file is available [here](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
+Both of these methods will fix this issue most likely, but you may encounter `WAFChallengeError` more often. Nevertheless, the guide for setting up `tt_target_idc` in your config file is available [here](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
 
 ## `StreamDataNotFoundError` occurs
 
