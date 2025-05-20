@@ -37,6 +37,26 @@ By default, the program will download the highest quality stream. If you want to
 uv run -m tk3u8 username -q uhd
 ```
 
+### Wait until live before downloading
+
+If a user is not live yet  but you want the program to start downloading as soon as they go live, you can do this by simply adding `--wait_until_live` option in the command-line just like this:
+
+```sh
+uv run -m tk3u8 username --wait-until-live
+```
+
+With this command, the program will check if the user is live. If the user is live, the program will attempt to download the stream. Otherwise, the program will wait for the user to go live, and will check again every 30 seconds by default. To change how often it will check, refer to the guide below on [setting the timeout](#setting-timeout-for-checking-live-status).
+
+### Setting timeout for checking live status
+
+This argument is use along with `--wait-until-live` arg. This specifies how many seconds the program will wait before rechecking if the user is live. To use this arg, put `--timeout value` in the command-line, where `value` must be an integer that is at least 1:
+
+```sh
+uv run -m tk3u8 username --wait-until-live --timeout=45
+```
+
+However, I do not suggest entering a number less than 30 seconds to avoid sending too many requests to the server. Doing this could cause potential problems with the program, and may potentially ban your IP or account (though I'm not sure with this one, but it is better to be safe than sorry).
+
 ### Using proxy
 
 You can also use a proxy by specifying the `IP_ADDRESS:PORT` in `--proxy` arg:
