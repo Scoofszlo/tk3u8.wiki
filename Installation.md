@@ -6,7 +6,7 @@ This section will walk you through the process of setting up the required enviro
 
 
 ## Requirements
-- Windows, Linux
+- Windows or Linux
 - Python `>=3.10.0`
 - ffmpeg
 - uv
