@@ -1,5 +1,8 @@
 There are two ways to use this program. For the easiest and straightforward approach, you can [use the program through your terminal](#using-through-terminal). Advanced users may choose to use the program within a script, however, the steps will not be included in this guide as I have yet to publish an official package for this project (I hope you can wait!).
 
+> [!IMPORTANT]  
+> This guide is intended to work for v0.3.0 only.
+
 ## Using through terminal
 
 The simplest way to use this program is through your terminal (e.g., Command Prompt on Windows). After following the [installation](https://github.com/Scoofszlo/tk3u8/wiki/Installation) steps, you can now use several commands to perform basic stuff like [downloading a live stream](#downloading-a-live-stream). Refer to the following steps below on each command usage.
@@ -8,7 +11,7 @@ The simplest way to use this program is through your terminal (e.g., Command Pro
 
 To download a live stream from a user, simply run:
 ```sh
-uv run -m tk3u8 username  # Replace 'username` with actual username of choice
+uv run tk3u8 username  # Replace 'username` with actual username of the user
 ```
 
 If the user is not live, the program will raise an error:
@@ -17,24 +20,22 @@ tk3u8.exceptions.UserNotLiveError: User @username is not live.
 ```
 
 If the user is live, the program will show the following output:
-```sh
-Starting download:
-Username: @username
-Quality: original
-Stream Link: https://pull-hls-f16-va01.tiktokcdn.com/... # Stream link may vary
+```text
+User @username is now streaming live.
+Starting download for user @username (quality: original, stream Link: https://pull-hls-f16-va01.tiktokcdn.com/...) # Stream link may vary
 ```
 
 After this appears, you will see many messages popping up, which is from ffmpeg. If this kinda overwhelms you, you don't have to worry about these messages. It is just the library that logs its activity as it is processing and capturing the live stream data.
 
 ### Saving the live stream
 
-To stop recording and save the live stream, just hit `Ctrl+C` on your keyboard and wait for yt-dlp to finish and cleanup everything. The stream will be saved in `<project_directory>/user_data/downloads/username` folder with a filename, for example,`username-20251225-original.mp4`
+To stop recording and save the live stream, just hit `Ctrl+C` on your keyboard and wait for yt-dlp to finish and cleanup everything. The stream will be saved in `tk3u8` directory inside your Downloads folder. This folder will contain subfolders for each user you have downloaded from, with a filename, for example, `username-20251225_081015-original.mp4`
 
 ### Choosing stream quality
 
 By default, the program will download the highest quality stream. If you want to specify the quality to download, simply choose either `original`, `uhd_60`, `uhd`, `hd_60`, `hd`, `ld`, or `sd`.
 ```sh
-uv run -m tk3u8 username -q uhd
+uv run tk3u8 username -q uhd
 ```
 
 ### Wait until live before downloading
@@ -42,17 +43,17 @@ uv run -m tk3u8 username -q uhd
 If a user is not live yet  but you want the program to start downloading as soon as they go live, you can do this by simply adding `--wait_until_live` option in the command-line just like this:
 
 ```sh
-uv run -m tk3u8 username --wait-until-live
+uv run tk3u8 username --wait_until_live
 ```
 
 With this command, the program will check if the user is live. If the user is live, the program will attempt to download the stream. Otherwise, the program will wait for the user to go live, and will check again every 30 seconds by default. To change how often it will check, refer to the guide below on [setting the timeout](#setting-timeout-for-checking-live-status).
 
 ### Setting timeout for checking live status
 
-This argument is use along with `--wait-until-live` arg. This specifies how many seconds the program will wait before rechecking if the user is live. To use this arg, put `--timeout value` in the command-line, where `value` must be an integer that is at least 1:
+This argument is use along with `--wait_until_live` arg. This specifies how many seconds the program will wait before rechecking if the user is live. To use this arg, put `--timeout value` in the command-line, where `value` must be an integer that is at least 1:
 
 ```sh
-uv run -m tk3u8 username --wait-until-live --timeout=45
+uv run tk3u8 username --wait_until_live --timeout=45
 ```
 
 However, I do not suggest entering a number less than 30 seconds to avoid sending too many requests to the server. Doing this could cause potential problems with the program, and may potentially ban your IP or account (though I'm not sure with this one, but it is better to be safe than sorry).
@@ -62,7 +63,7 @@ However, I do not suggest entering a number less than 30 seconds to avoid sendin
 You can also use a proxy by specifying the `IP_ADDRESS:PORT` in `--proxy` arg:
 ```sh
 # Replace with your actual proxy address
-uv run -m tk3u8 username --proxy 127.0.0.1:80
+uv run tk3u8 username --proxy 127.0.0.1:80
 ```
 
 Or you can supply it too in the config file located in `user_data/config.toml`:
