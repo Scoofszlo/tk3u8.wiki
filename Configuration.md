@@ -1,8 +1,16 @@
-This section explains how to configure `tk3u8` using the `user_data/config.toml` file, as well as some guides for setting up each key and value.
+This section explains how to configure `tk3u8` using the `tk3u8.conf` file, as well as some guides for setting up each key and value.
 
-## The configuration file: `user_data/config.toml`
+> [!IMPORTANT]  
+> This guide is intended to work for v0.3.0 only.
 
-The main configuration file is located at `user_data/config.toml`. This will be created once you have started downloading a live stream. You can also manually create one instead with this format:
+## The configuration file: `tk3u8.conf`
+
+The main configuration file is located at various locations:
+- Windows: `%LocalAppData%/tk3u8/tk3u8.conf`
+- Linux: `/home/username/.local/share/tk3u8/tk3u8.conf`
+- macOS: `/Users/username/Library/Application Support/tk3u8/tk3u8.conf`
+
+This config file will be created once you have started downloading a live stream. Alternatively, you can manually create one with this format:
 
 ```toml
 [config]
