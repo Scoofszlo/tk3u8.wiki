@@ -33,7 +33,7 @@ To stop recording and save the live stream, just hit `Ctrl+C` on your keyboard a
 
 ### Choosing stream quality
 
-By default, the program will download the highest quality stream. If you want to specify the quality to download, simply choose either `original`, `uhd_60`, `uhd`, `hd_60`, `hd`, `ld`, or `sd`.
+By default, the program will download the highest quality available. If you want to specify the quality to download, simply choose either `original`, `uhd_60`, `uhd`, `hd_60`, `hd`, `ld`, or `sd`.
 ```sh
 uv run tk3u8 username -q uhd
 ```
