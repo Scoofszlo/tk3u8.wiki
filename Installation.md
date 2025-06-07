@@ -2,7 +2,7 @@ This section will walk you through the process of setting up the required enviro
 
 
 > [!IMPORTANT]  
-> This guide is intended to work for v0.3.0 only.
+> This guide applies specifically for v0.3.0 installation only.
 
 
 ## Requirements

@@ -1,7 +1,7 @@
 This section explains how to configure `tk3u8` using the `tk3u8.conf` file, as well as some guides for setting up each key and value.
 
 > [!IMPORTANT]  
-> This guide is intended to work for v0.3.0 only.
+> This guide applies specifically to installation of v0.3.0 only.
 
 ## The configuration file: `tk3u8.conf`
 
