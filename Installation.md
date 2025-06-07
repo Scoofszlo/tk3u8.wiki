@@ -1,5 +1,12 @@
+This section will walk you through the process of setting up the required environment and installing all necessary dependencies to get tk3u8 running on your  system. 
+
+
+> [!IMPORTANT]  
+> This guide is intended to work for v0.3.0 only.
+
+
 ## Requirements
-- Windows OS
+- Windows, Linux
 - Python `>=3.10.0`
 - ffmpeg
 - uv
@@ -23,16 +30,17 @@
     ```
 7. Use the latest published release. (Skip this step if you want to use all of latest changes and updates from this repository.)
     ```sh
-    git checkout tags/v0.1.1
+    git checkout tags/v0.3.0
     ```
 8. Run the program.
     ```sh
-    uv run -m tk3u8 -h
+    uv run tk3u8 -h
     ```
     When installed properly, the output should look like this:
     ```text
-    Usage: __main__.py [-h] [-q {original,uhd_60,uhd,hd_60,hd,ld,sd}] [--proxy PROXY] username
-
+    Usage: tk3u8 [-h] [-q {original,uhd_60,uhd,hd_60,hd,ld,sd}] [--proxy PROXY]
+                  [--wait_until_live] [--timeout TIMEOUT] [--log_level {DEBUG,ERROR}] username
+    
     tk3u8 - A TikTok live downloader
 
     Positional Arguments:
@@ -45,6 +53,8 @@
     --proxy PROXY           The proxy server to use for downloading. Sample format: 127.0.0.1:8080
     --wait_until_live       Let the program wait until the user goes live to start downloading stream
     --timeout TIMEOUT       Set the timeout in seconds before rechecking if the user is live.
+    --log_level {DEBUG,ERROR}
+                            Set the logging level (default: no logging if not used)
     ```
 
 For steps on how to use the program, head over to the [Usage](./usage) guide.
