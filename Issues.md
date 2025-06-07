@@ -1,5 +1,7 @@
 This page covers the issues that may arise within the usage of the program, explains what causes themn, and what should you do.
 
+> This guide applies specifically to installations of v0.2.0 or above.
+
 ## `WAFChallengeError` occasionally pops up
 
 Occasionally, when you download a stream from a user, you may encounter `WAFChallengeError` raised by the program. There is no solid evidence for this one, but one possible reason is that it is just the site's prevention of handling bot requests to their server.
@@ -8,8 +10,6 @@ Based on testing so far, here are some possible temporary fixes.:
 - Wait for a minute or two and try again.
 - Use a VPN; or
 - Set up `session_id_ss` and `tt_target_idc` in the config file. [[Guide]](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc)
-
-I have discovered a method to potentially minimize this error to happen. This is planned for release somewhere in `v0.3.0` or `v0.4.0`, so stay tuned!
 
 ## `StreamLinkNotFoundError` occurs
 
@@ -50,6 +50,12 @@ Both of these methods will fix this issue most likely, but you may encounter `WA
 ## `StreamDataNotFoundError` occurs
 
 The cause of this exception is not yet confirmed due to limited testing, but I suspect that this is due to live restrictions. To fix this, you have to supply `sessionid_ss` in your config file. To set this up, refer to this [guide](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc).
+
+## `HLSHLSLinkNotFoundError` occurs
+
+The cause of this issue is unknown. However, setting up `sessionid_ss` in your config file usually resolves it. Ironically, if you already have `sessionid_ss` set and this error still occurs, removing it may make things work again. Sometimes, you just have to experiment with this one.
+
+The cause of this issue is unknown. However, setting up `sessionid_ss` in your config file resolves this. Conversely, if you have already set `sessionid_ss` and  this error occurs, removing it may make things work again. I don't really know why, so I guess you kinda have to play with this one.
 
 ## See Also
 
