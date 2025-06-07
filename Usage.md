@@ -29,7 +29,7 @@ After this appears, you will see many messages popping up, which is from ffmpeg.
 
 ### Saving the live stream
 
-To stop recording and save the live stream, just hit `Ctrl+C` on your keyboard and wait for yt-dlp to finish and cleanup everything. The stream will be saved in `tk3u8` directory inside your Downloads folder. This folder will contain subfolders for each user you have downloaded from, with a filename, for example, `username-20251225_081015-original.mp4`
+To stop recording and save the live stream, just hit `Ctrl+C` on your keyboard and wait for ffmpeg to finish and cleanup everything. The stream will be saved in `tk3u8` directory inside your Downloads folder. This folder will contain subfolders for each user you have downloaded from, with a filename, for example, `username-20251225_081015-original.mp4`
 
 ### Choosing stream quality
 
