@@ -5,6 +5,7 @@ Some of the key features include:
 
 - Download TikTok live stream by username through command-line
 - Choose stream quality (original, uhd, hd, etc.)
+- Let program download live stream once user goes online
 - Proxy support
 - Config support
 
