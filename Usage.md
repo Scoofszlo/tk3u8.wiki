@@ -1,7 +1,7 @@
 There are two ways to use this program. For the easiest and straightforward approach, you can [use the program through your terminal](#using-through-terminal). Advanced users may choose to use the program within a script, however, the steps will not be included in this guide as I have yet to publish an official package for this project (I hope you can wait!).
 
 > [!IMPORTANT]  
-> This guide applies specifically to installation of v0.3.0 only.
+> This guide applies specifically to installation of v0.3.1 only.
 
 ## Using through terminal
 
@@ -16,7 +16,7 @@ uv run tk3u8 username  # Replace 'username` with actual username of the user
 
 If the user is not live, the program will raise an error:
 ```sh
-tk3u8.exceptions.UserNotLiveError: User @username is not live.
+User @username is currently offline.
 ```
 
 If the user is live, the program will show the following output:
@@ -38,22 +38,29 @@ By default, the program will download the highest quality available. If you want
 uv run tk3u8 username -q uhd
 ```
 
+When the specified quality is not available, you will not be able to download it, thus printing this error message:
+
+```text
+User @username is now streaming live.
+Cannot proceed with downloading. The chosen quality (uhd_60) is not available for download.
+```
+
 ### Wait until live before downloading
 
-If a user is not live yet  but you want the program to start downloading as soon as they go live, you can do this by simply adding `--wait_until_live` option in the command-line just like this:
+If a user is not live yet  but you want the program to start downloading as soon as they go live, you can do this by simply adding `--wait-until-live` option in the command-line just like this:
 
 ```sh
-uv run tk3u8 username --wait_until_live
+uv run tk3u8 username --wait-until-live
 ```
 
 With this command, the program will check if the user is live. If the user is live, the program will attempt to download the stream. Otherwise, the program will wait for the user to go live, and will check again every 30 seconds by default. To change how often it will check, refer to the guide below on [setting the timeout](#setting-timeout-for-checking-live-status).
 
 ### Setting timeout for checking live status
 
-This argument is use along with `--wait_until_live` arg. This specifies how many seconds the program will wait before rechecking if the user is live. To use this arg, put `--timeout value` in the command-line, where `value` must be an integer that is at least 1:
+This argument is use along with `--wait-until-live` arg. This specifies how many seconds the program will wait before rechecking if the user is live. To use this arg, put `--timeout value` in the command-line, where `value` must be an integer that is at least 1:
 
 ```sh
-uv run tk3u8 username --wait_until_live --timeout=45
+uv run tk3u8 username --wait-until-live --timeout=45
 ```
 
 However, I do not suggest entering a number less than 30 seconds to avoid sending too many requests to the server. Doing this could cause potential problems with the program, and may potentially ban your IP or account (though I'm not sure with this one, but it is better to be safe than sorry).
