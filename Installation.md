@@ -8,7 +8,7 @@ This section will walk you through the process of setting up the required enviro
 There are two ways to install tk3u8:
 
 1. **Using Git and uv** (recommended): Clone the repository using Git and use `uv` to run the program. This method helps avoid potential issues and is best for most users.
-2. **Using `pip`**: Install it using a command-line: `pip install tk3u8`. Use this only if you are knowledgeable enough and you are comfortable installing the dependencies of this program system-wide. Doing so may conflict with those already installed on your system.
+2. **Using `pip`**: Install it using a command-line: `pip install tk3u8`. Use this only if you are knowledgeable enough and you are comfortable installing the dependencies of this program system-wide. Doing so may conflict with those already installed on your system so please proceed with caution.
 
 ### Using Git and uv
 
