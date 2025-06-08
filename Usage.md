@@ -18,7 +18,7 @@ To download a live stream from a user, simply run:
 uv run tk3u8 username  # Replace 'username` with actual username of the user
 ```
 
-If the user is not live, the program will raise an error:
+If the user is not live, the program will show a message saying:
 ```sh
 User @username is currently offline.
 ```
