@@ -7,6 +7,10 @@ There are two ways to use this program. For the easiest and straightforward appr
 
 The simplest way to use this program is through your terminal (e.g., Command Prompt on Windows). After following the [installation](https://github.com/Scoofszlo/tk3u8/wiki/Installation) steps, you can now use several commands to perform basic stuff like [downloading a live stream](#downloading-a-live-stream). Refer to the following steps below on each command usage.
 
+
+> [!NOTE]  
+> For users who have installed the system through `pip`, omit the `uv run` for each command listed below.
+
 ### Downloading a live stream
 
 To download a live stream from a user, simply run:
