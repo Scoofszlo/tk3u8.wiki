@@ -1,7 +1,7 @@
 This page covers the issues that may arise within the usage of the program, explains what causes themn, and what should you do.
 
 > [!IMPORTANT]
-> This guide applies specifically to installations of v0.2.0 or above only.
+> This guide applies specifically to installations of `>=v0.2.0` only.
 
 ## `WAFChallengeError` occasionally pops up
 
