@@ -12,7 +12,7 @@ Based on testing so far, here are some possible temporary fixes.:
 - Use a VPN; or
 - Set up `session_id_ss` and `tt_target_idc` in the config file. [[Guide]](https://github.com/Scoofszlo/tk3u8/wiki/Configuration/#grabbing-and-setting-up-sessionid_ss-andor-tt_target_idc)
 
-## `StreamLinkNotFoundError` occurs
+## `HLSLinkNotFoundError` occurs
 
 This one is likely to happen for those who live in the US region (and potentially nearby countries as well), or if you set `tt_target_idc` to `useast2a` in the config file. To explain `tt_target_idc` in simple terms, it is kinda like the server location that your account connects to. 
 
